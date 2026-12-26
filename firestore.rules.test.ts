@@ -1,5 +1,5 @@
 /**
- * Payload-First Security Invariant Verification for AegisDesk Firestore Rules
+ * Payload-First Security Invariant Verification for TriageX Firestore Rules
  * Verifies the "Dirty Dozen" adversarial payloads against the blueprint bounds and rules constraints.
  */
 import assert from 'node:assert/strict';

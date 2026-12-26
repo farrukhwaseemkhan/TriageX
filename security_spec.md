@@ -1,4 +1,4 @@
-# Security Specification — AegisDesk CIMS Firestore Rules
+# Security Specification — TriageX Firestore Rules
 
 ## 1. Data Invariants
 1. **Default-Deny Baseline**: Every unmapped path under `/databases/{database}/documents` is denied for all reads and writes.

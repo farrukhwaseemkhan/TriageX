@@ -1,6 +1,6 @@
 # Technology Stack & OOP Class Architecture
 
-This document records the single approved library per job in AegisDesk CIMS, why it was chosen, and the object-oriented class map that organizes the codebase. No dependency should be added when an existing library or Node/browser built-in already handles the job.
+This document records the single approved library per job in TriageX, why it was chosen, and the object-oriented class map that organizes the codebase. No dependency should be added when an existing library or Node/browser built-in already handles the job.
 
 ## 1. Approved Libraries (One Library Per Job)
 
@@ -27,7 +27,7 @@ This document records the single approved library per job in AegisDesk CIMS, why
 ## 2. Adaptation Notes vs. Prompt Pack Assumptions
 
 - The PDF prompt packs referenced Next.js App Router, Supabase Postgres, pgTAP, Cloudinary, Axios, and Upstash.
-- AegisDesk runs natively on **React 19 + Vite + Express + SQLite (`node:sqlite`)** inside AI Studio's single-port (`3000`) preview environment.
+- TriageX runs natively on **React 19 + Vite + Express + SQLite (`node:sqlite`)** inside AI Studio's single-port (`3000`) preview environment.
 - Every safeguard (dual control, append-only audit ledger, TOTP anti-replay, isolated avatar storage, magic-byte file guard, input validation, circuit breaker, daily quota budget, PDF receipts, security headers, and plain-language UI copy) is implemented directly on this stack without pulling in unconfigured external services.
 
 ## 3. OOP Class Architecture

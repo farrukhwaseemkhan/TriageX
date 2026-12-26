@@ -15,7 +15,7 @@ import {
 } from '../schema.ts';
 
 function setupIsolatedEnv() {
-  const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'aegisdesk-gov-test-'));
+  const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'triagex-gov-test-'));
   const dbPath = path.join(tmpDir, 'test.db');
   const db = new DatabaseSync(dbPath);
   db.exec('PRAGMA foreign_keys = ON;');

@@ -78,7 +78,7 @@ export async function generateIncidentPdfBuffer(params: {
       .font('Helvetica-Bold')
       .fontSize(9)
       .fillColor('#93c5fd')
-      .text('AEGISDESK CIMS  ·  INDUSGRID OPERATIONS  ·  SYNTHETIC WORKSPACE', leftX + 14, bandTop);
+      .text('TRIAGEX  ·  SECURITY INCIDENT REPORT', leftX + 14, bandTop);
     doc
       .font('Helvetica-Bold')
       .fontSize(16)

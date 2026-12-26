@@ -1,7 +1,7 @@
 import { apiFetch } from './api.ts';
 import type { ThemePref } from '../shared/types.ts';
 
-const THEME_STORAGE_KEY = 'aegisdesk_theme';
+const THEME_STORAGE_KEY = 'triagex_theme';
 
 let activeRequest = false;
 let pendingTheme: ThemePref | null = null;

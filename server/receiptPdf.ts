@@ -71,7 +71,7 @@ export class AcknowledgementReceiptPdfBuilder {
       // Top banner
       doc.rect(leftX, doc.y, pageWidth, 64).fill('#0f172a');
       const bandTop = doc.y + 12;
-      doc.font('Helvetica-Bold').fontSize(8.5).fillColor('#93c5fd').text('AEGISDESK CIMS  ·  REPORT ACKNOWLEDGEMENT RECEIPT', leftX + 14, bandTop);
+      doc.font('Helvetica-Bold').fontSize(8.5).fillColor('#93c5fd').text('TRIAGEX  ·  REPORT ACKNOWLEDGEMENT RECEIPT', leftX + 14, bandTop);
       doc.font('Helvetica-Bold').fontSize(16).fillColor('#ffffff').text(incident.displayId, leftX + 14, bandTop + 15);
       doc.y += 78;
 

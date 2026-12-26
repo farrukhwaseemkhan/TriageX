@@ -227,7 +227,7 @@ export class SmtpClient implements MailSender {
         await this.sendCmd(socket, `AUTH PLAIN ${authPayload}`, '235', cfg.timeoutMs);
       }
 
-      const boundary = `aegis_${crypto.randomBytes(10).toString('hex')}`;
+      const boundary = `triagex_${crypto.randomBytes(10).toString('hex')}`;
       const mimeMessage = [
         `From: ${safeFrom}`,
         `To: ${safeTo}`,

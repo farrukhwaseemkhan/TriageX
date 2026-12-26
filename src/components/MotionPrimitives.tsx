@@ -17,7 +17,7 @@ export function useMotionLevel() {
 export function MotionProvider({ children }: { children: React.ReactNode }) {
   const [level, setLevelState] = useState<MotionLevel>(() => {
     try {
-      const saved = localStorage.getItem('aegisdesk_motion');
+      const saved = localStorage.getItem('triagex_motion');
       if (saved === 'full' || saved === 'reduced' || saved === 'calm') return saved;
       if (window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) return 'reduced';
     } catch {
@@ -29,7 +29,7 @@ export function MotionProvider({ children }: { children: React.ReactNode }) {
   useEffect(() => {
     document.documentElement.dataset.motion = level;
     try {
-      localStorage.setItem('aegisdesk_motion', level);
+      localStorage.setItem('triagex_motion', level);
     } catch {
       // ignore
     }

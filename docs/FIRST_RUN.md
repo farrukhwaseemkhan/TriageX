@@ -1,6 +1,6 @@
 # First-Run Setup & Role Management Runbook
 
-This guide explains how AegisDesk CIMS initializes safely and how to move from an empty installation to a working System Administrator, Security Manager (CISO), Security Analyst, and Employee under dual control.
+This guide explains how TriageX initializes safely and how to move from an empty installation to a working System Administrator, Security Manager (CISO), Security Analyst, and Employee under dual control.
 
 ## 1. Environment Preparation
 

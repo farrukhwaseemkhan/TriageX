@@ -78,14 +78,16 @@ function normalizeRoutePath(raw: string): string {
 
 const PUBLIC_ALL_ROUTES = new Set(['/', '/services', '/how-it-works', '/roles', '/about']);
 
+const APP_TAB_TITLE = 'TriageX - Signal in Containment out';
+
 const ROUTE_TITLES: Record<string, string> = {
-  '/': 'TriageX — Signal in. Containment out.',
-  '/services': 'Services — TriageX',
-  '/how-it-works': 'How It Works — TriageX',
-  '/roles': 'Roles — TriageX',
-  '/about': 'About — TriageX',
-  '/login': 'Sign in — TriageX',
-  '/app': 'Workspace — TriageX',
+  '/': APP_TAB_TITLE,
+  '/services': APP_TAB_TITLE,
+  '/how-it-works': APP_TAB_TITLE,
+  '/roles': APP_TAB_TITLE,
+  '/about': APP_TAB_TITLE,
+  '/login': APP_TAB_TITLE,
+  '/app': APP_TAB_TITLE,
 };
 
 // Unit 11 & X2: Lazy-load large screens, modals & charts only when opened
@@ -228,7 +230,7 @@ export default function App() {
     if (pathname.startsWith('/app')) {
       document.title = ROUTE_TITLES['/app'];
     } else {
-      document.title = ROUTE_TITLES[pathname] ?? 'Page not found — TriageX';
+      document.title = ROUTE_TITLES[pathname] ?? APP_TAB_TITLE;
     }
   }, [pathname]);
 

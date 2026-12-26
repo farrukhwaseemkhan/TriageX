@@ -39,7 +39,7 @@ export function enforceEnglishLtr(): void {
     document.documentElement.dir = 'ltr';
   }
   try {
-    localStorage.removeItem('aegisdesk_locale');
+    localStorage.removeItem('triagex_locale');
   } catch {
     // ignore
   }

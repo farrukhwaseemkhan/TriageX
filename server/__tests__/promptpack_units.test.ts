@@ -24,7 +24,7 @@ import { ROLE_NAMES } from '../../src/shared/types.ts';
 import { buildBilingualEmail } from '../mailer.ts';
 
 function makeTempDbPath(): string {
-  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'aegis-pp-'));
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'triagex-pp-'));
   return path.join(dir, 'test.db');
 }
 

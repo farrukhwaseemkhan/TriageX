@@ -1,4 +1,4 @@
-# AegisDesk CIMS — Verified Stack Record (`STACK.md`)
+# TriageX — Verified Stack Record (`STACK.md`)
 
 Generated from real project files (Requirement **P1**). Every entry cites the file that proves it.
 

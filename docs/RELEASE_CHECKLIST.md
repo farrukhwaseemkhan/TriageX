@@ -1,4 +1,4 @@
-# AegisDesk CIMS Release Checklist
+# TriageX Release Checklist
 
 Use this checklist before every production deployment or major schema change. Record evidence links or command outputs, never passwords, tokens, or one-time codes.
 

@@ -5,7 +5,7 @@
 ## 1. Database Evaluation (Replacing Local `node:sqlite`)
 Current state: `data/cims.db` lives on container-local disk and uses Node's built-in `node:sqlite` (`DatabaseSync`). Container redeploys or multiple instances lose local changes.
 
-| Option | Fit for AegisDesk | Free Tier / Cost Estimate (confirm current pricing) | Migration Effort |
+| Option | Fit for TriageX | Free Tier / Cost Estimate (confirm current pricing) | Migration Effort |
 | --- | --- | --- | --- |
 | **Turso (`@libsql/client`)** | Closest match (SQLite dialect, minimal SQL rewrite). | Generous free tier; low pay-as-you-go beyond limits. | **Low–Medium**: refactor synchronous `db.prepare().get()` calls to async `client.execute()`. |
 | **Cloud SQL (PostgreSQL)** | Strongest relational guarantees, IAM auth, automated backups, multi-instance ready. | Small/Developer tier ~$0–$15/mo for low traffic. | **Medium–High**: translate SQLite SQL/triggers (`PRAGMA`, `datetime`, `INSERT OR IGNORE`) to Postgres. |

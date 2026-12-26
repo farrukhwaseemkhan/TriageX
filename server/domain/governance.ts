@@ -521,7 +521,7 @@ export class ApprovalFormService {
       };
 
       doc.rect(x, doc.y, width, 60).fill('#0f172a');
-      doc.font('Helvetica-Bold').fontSize(8.5).fillColor('#93c5fd').text('AEGISDESK CIMS  ·  ACCESS & CHANGE APPROVAL RECORD', x + 14, doc.y + 12);
+      doc.font('Helvetica-Bold').fontSize(8.5).fillColor('#93c5fd').text('TRIAGEX  ·  ACCESS & CHANGE APPROVAL RECORD', x + 14, doc.y + 12);
       doc.font('Helvetica-Bold').fontSize(15).fillColor('#ffffff').text(record.formNumber, x + 14, doc.y + 15);
       doc.y += 40;
 

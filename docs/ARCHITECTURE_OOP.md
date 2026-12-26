@@ -1,6 +1,6 @@
 # CIMS Object-Oriented Architecture & Release Gate Mapping
 
-This document maps every class and test from the December 22, 2026 Architecture Specification (`CIMS_Architecture_and_Prompts.pdf`) to its actual TypeScript implementation in AegisDesk CIMS.
+This document maps every class and test from the December 22, 2026 Architecture Specification (`CIMS_Architecture_and_Prompts.pdf`) to its actual TypeScript implementation in TriageX.
 
 ## 1. Platform Adaptation Note
 

@@ -69,7 +69,6 @@ const COMMON_PASSWORDS = new Set([
   '1234567890123456',
   'letmein12345678',
   'indusgrid123456',
-  'aegisdesk123456',
   'triagex123456',
   'correcthorsebatterystaple',
   'iloveyou1234567',
