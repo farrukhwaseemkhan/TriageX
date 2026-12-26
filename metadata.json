@@ -1,0 +1,6 @@
+{
+  "name": "TriageX",
+  "description": "Cybersecurity Incident Management System for reporting, triaging, investigating, containing, and learning from security incidents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
